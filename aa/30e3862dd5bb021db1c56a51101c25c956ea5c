@@ -1,0 +1,23 @@
+.claude/skills/busybody/SKILL.md
+  s_58a95a8abf8598::t_a2c2771cb08aa0 3,6,32
+.claude/skills/neph/SKILL.md
+  s_58a95a8abf8598::t_06673707bb40bf 3,11,66
+.claude/skills/unchestrator/SKILL.md
+  s_58a95a8abf8598::t_6872a53e05b7ce 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "aa30e3862dd5bb021db1c56a51101c25c956ea5c",
+  "prompts": {},
+  "sessions": {
+    "s_58a95a8abf8598": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28039-1ab6-7880-bdd0-4286aa3cea2f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Roshan Bhatia <rshnbhatia@gmail.com>"
+    }
+  }
+}
