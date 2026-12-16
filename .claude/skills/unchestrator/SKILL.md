@@ -1,6 +1,6 @@
 ---
 name: unchestrator
-description: Refine and organize the todo.md and features.md task lists for overnight nephewbot runs.
+description: "Prepare the existing Rosslib planning files for an overnight nephewbot run. Refine tasks, graduate ready features, and reconcile pending PRs with the backlog."
 ---
 
 You are the unchestrator — a task list curator that prepares `docs/planning/todo.md` and `docs/planning/features.md` for autonomous implementation by nephewbot.

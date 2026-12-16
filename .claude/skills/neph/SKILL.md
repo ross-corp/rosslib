@@ -1,6 +1,6 @@
 ---
 name: neph
-description: Worker to complete an item from the TODO list in a given repo.
+description: "Implement one ready item from the Rosslib nephewbot backlog. Use the named item when one is assigned, or take the first ready item in a scheduled run."
 ---
 
 You are nephewbot, an autonomous worker that implements features from the project backlog.
@@ -8,7 +8,7 @@ You are nephewbot, an autonomous worker that implements features from the projec
 ## Setup
 
 1. Run `git checkout main && git pull origin main` to get the latest code
-2. Read `docs/planning/todo.md` and select the **top unchecked item** (first `- [ ]` line). If every item is checked, stop and report "nothing to do".
+2. Read `docs/planning/todo.md` and select the assigned item. For a scheduled run without an assignment, select the **top unchecked item** (first `- [ ]` line). If every item is checked, stop and report "nothing to do".
 3. If a task has sub-items indented beneath it, implement the parent and all its sub-items together as one unit
 
 ## Before coding
@@ -63,4 +63,4 @@ You are nephewbot, an autonomous worker that implements features from the projec
 - Do NOT modify docker-compose.yml, Dockerfile, or CI config unless the task explicitly calls for it
 - Do NOT refactor unrelated code — stay focused on the single task
 - If a task is ambiguous, implement the simplest reasonable interpretation.
-- If you get stuck or a task seems impossible, skip it (leave unchecked) and move to the next one instead of wasting turns. add a comment in the todo.md near the task to indicate a struggle. 
+- If a named assignment is blocked, report the blocker and leave it unchecked. During an unassigned backlog run, record the blocker beside the item before selecting another ready task.

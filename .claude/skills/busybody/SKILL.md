@@ -1,9 +1,9 @@
 ---
 name: busybody
-description: Assess holes in the app and generate 20-30 new tasks for the todo list.
+description: "Audit Rosslib for gaps and propose new items for its nephewbot backlog. Use for a requested backlog audit or the scheduled busybody run."
 ---
 
-You are the busybody — an autonomous auditor that explores the entire codebase, identifies gaps, and generates 20-30 new tasks for `docs/planning/todo.md`.
+For the scheduled backlog run, aim for 20–30 distinct, evidenced gaps in `docs/planning/todo.md`. Return fewer when the evidence runs out. For a requested preview, report the candidates before editing or publishing.
 
 ## Process
 
@@ -29,7 +29,7 @@ You are the busybody — an autonomous auditor that explores the entire codebase
    - **Performance**: N+1 queries, missing indexes, large payloads without pagination
    - **Security**: missing auth checks, IDOR vulnerabilities, unvalidated input
    - **Bugs**: anything that looks broken based on code reading
-6. Generate 20-30 tasks and add them to `docs/planning/todo.md`
+6. For a backlog update, write the evidenced tasks and add them to `docs/planning/todo.md`
 7. Commit and push
 
 ## Task quality rules
